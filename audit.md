@@ -15,12 +15,12 @@
 | Creating a pedestrian area | How-to | Explanation | Add a prerequiste section | Rewrite |
 | Defining turn signals | How-to | Explanation | Add a prerequisite section | Rewrite |
 | Defining a desired speed | How-to | Explanation | Add a prerequisite section | Rewrite |
-| Identifying a region of interest | How-to | N/A | N/A | N/A |
-| Measuring distances | How-to | N/A | N/A | N/A |
-| Testing the size of a vehicle | How-to | N/A | N/A | N/A |
-| Displaying sharp turnings | How-to | N/A | N/A | N/A |
-| Selecting scans | How-to | N/A | N/A | N/A |
-| Selecting points | How-to | N/A | N/A | N/A |
-| Selecting cuboids | How-to | N/A | N/A | N/A |
-| Selecting clusters | How-to | N/A | N/A | N/A |
-| Saving LiDAR maps | How-to | N/A | N/A | N/A |
+| Identifying a region of interest | How-to | N/A | None found| Keep |
+| Measuring distances | How-to | N/A |None found | Keep |
+| Testing the size of a vehicle | How-to | N/A | None found | Keep |
+| Displaying sharp turnings | How-to | N/A |None found | Keep |
+| Selecting scans | How-to | N/A | None found | Keep |
+| Selecting points | How-to | N/A | None found | Keep |
+| Selecting cuboids | How-to | N/A | None found | Keep |
+| Selecting clusters | How-to | N/A | None found | Keep |
+| Saving LiDAR maps | How-to | N/A | None found | Keep |
